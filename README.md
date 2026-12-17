@@ -6,7 +6,7 @@
 
 
 ## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/@Bluecat-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Bx2PhgndEC)
+[![Discord](https://img.shields.io/badge/@Bluecat-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white)]([https://discord.gg/Bx2PhgndEC](https://discord.com/users/574530293382250511))
 [![Steam](https://img.shields.io/badge/Steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)](https://steamdb.info/calculator/76561199492050998/?cc=eu&all_games#games)
 [![AniList](https://img.shields.io/badge/AniList-02A9FF?style=for-the-badge&logo=anilist&logoColor=fff)]([#](https://anilist.co/user/BlueCxt/))
 
