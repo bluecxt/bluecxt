@@ -36,7 +36,6 @@
 ![Gemini](https://img.shields.io/badge/Gemini-886FBF?style=for-the-badge&logo=googlegemini&logoColor=fff)
 ![Linear](https://img.shields.io/badge/Linear-5E6AD2?style=for-the-badge&logo=linear&logoColor=fff)
 ![KDE Plasma](https://img.shields.io/badge/KDE%20Plasma-1D99F3?style=for-the-badge&logo=kdeplasma&logoColor=fff)
-![Floorp Badge](https://img.shields.io/badge/Floorp-5309E8?logo=floorp&logoColor=fff&style=for-the-badge)
 ![n8n Badge](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=fff&style=for-the-badge)
 ![Ktor Badge](https://img.shields.io/badge/Ktor-087CFA?logo=ktor&logoColor=fff&style=for-the-badge)
 ![Android Badge](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=fff&style=for-the-badge)
